@@ -364,7 +364,8 @@ select:focus-visible {
     min-height: 560px;
   }
 
-  #treemap {
+  #treemap,
+  #barchart {
     width: 100vw;
     margin-left: calc((100vw - 100%) / -2);
   }

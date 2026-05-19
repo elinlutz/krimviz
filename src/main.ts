@@ -615,6 +615,12 @@ function refresh(): void {
 
 chartTypeSelect.addEventListener("change", () => {
   chartType = chartTypeSelect.value as ChartType;
+  if (chartType === "barchart") {
+    selectedView = "total";
+    selectedCategory = TOTAL_ROW;
+    viewSelect.value = selectedView;
+    barCategorySelect.value = selectedCategory;
+  }
   refresh();
 });
 viewSelect.addEventListener("change", () => {
